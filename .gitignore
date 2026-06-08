@@ -1,0 +1,33 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+/backend/target/
+/frontend/dist/
+/frontend/node_modules/
+frontend/.vite
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Database
+*.sql
+
+# Docker
+.docker/
+.dockerignore
+
+# OS
+*.class
+*.jar
